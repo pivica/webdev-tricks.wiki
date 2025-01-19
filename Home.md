@@ -1,4 +1,4 @@
-Welcome to the webdev-tricks wiki!
+Qurated web development tips and snippets, gathered over time but often forgotten.
 
 [[UX]]
 
