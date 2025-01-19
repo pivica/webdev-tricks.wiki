@@ -1,5 +1,7 @@
 Welcome to the webdev-tricks wiki!
 
-[[ux]]
+[[UX]]
 
 [[ddev]]
+
+[[Quotes]]
