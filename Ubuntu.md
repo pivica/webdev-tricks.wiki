@@ -13,3 +13,11 @@ sudo udevadm trigger --action=change
 Resources
 - https://github.com/k3s-io/k3s/issues/522#issuecomment-811737023
 - https://askubuntu.com/questions/82470/what-is-the-correct-way-to-restart-udev
+
+## xdg-desktop-portal-gnome taking too much RAM memory
+
+This is memory not releasing bug, until it is fixed just restart it:
+
+```
+systemctl restart --user xdg-desktop-portal-gnome
+```
