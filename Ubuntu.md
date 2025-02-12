@@ -16,7 +16,7 @@ Resources
 
 ## xdg-desktop-portal-gnome taking too much RAM memory
 
-This is memory not releasing bug, until it is fixed just restart it:
+This is a memory leak bug. Until it is fixed, just restart it like:
 
 ```
 systemctl restart --user xdg-desktop-portal-gnome
