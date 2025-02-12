@@ -12,7 +12,7 @@ Go to 'Help > Edit Custom VM Options...' enter
 
 Go to 'Settings > PHP > Composer', disable 'Check for available package updates', disable 'Show composer.hson top panel with quick actions'
 
-Go to 'Settings > Directories' and in 'Exclude files' input fields add next pattern `.ddev;.platform;.tmp_staging;_www;*.sql`
+Go to 'Settings > Directories' and in 'Exclude files' input fields add next pattern `.ddev;.platform;.tmp_staging;_www;*.sql`. **NOTE** that sadly this needs to be done per project :(
 
 Restart PhpStorm.
 
