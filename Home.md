@@ -2,6 +2,8 @@ Qurated web development tips and snippets, gathered over time but often forgotte
 
 [[ddev]]
 
+[[Drupal AI Context]]
+
 [[Quotes]]
 
 [[PhpStorm]]
