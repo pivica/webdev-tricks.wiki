@@ -2,7 +2,7 @@ Qurated web development tips and snippets, gathered over time but often forgotte
 
 [[ddev]]
 
-[[Drupal AI Context]]
+[[Drupal]]
 
 [[Quotes]]
 
