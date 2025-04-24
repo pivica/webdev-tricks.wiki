@@ -4,6 +4,8 @@ Qurated web development tips and snippets, gathered over time but often forgotte
 
 [[Drupal]]
 
+[[Icons]]
+
 [[Quotes]]
 
 [[PhpStorm]]
