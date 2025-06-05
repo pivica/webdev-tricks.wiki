@@ -4,9 +4,9 @@ Usefull if you do not use ngrok, or seting up local proxy server.
 
 - Edit `.ddev/config.yaml` and add next lines
   ```
-host_webserver_port: 8080
-host_https_port: 8443
-bind_all_interfaces: true
+  host_webserver_port: 8080
+  host_https_port: 8443
+  bind_all_interfaces: true
   ```
   Where 8080 abd 8443 needs to be a free port - use what ever you want that is not already used.
 - Restart ddev `ddev restart`
