@@ -5,7 +5,7 @@ git tag 8.x-1.0-rc1
 git push origin tag 8.x-1.0-rc1
 ```
 
-2. Create a new release for ddo project and generate release not like 
+2. Create a new release for ddo project and generate release log:
 
 ```
 ~/bin/drupalorg rn 8.x-1.0-beta5 8.x-1.0-rc1
