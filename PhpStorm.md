@@ -2,7 +2,11 @@
 
 - Go to 'Help > Edit Custom VM Options...' enter
   ```
-  -Xmx4096m
+  -Xms512m
+  -Xmx2048m
+  -XX:ReservedCodeCacheSize=512m
+  -XX:+UseG1GC
+  -XX:+UseStringDeduplication
   -Djava.net.preferIPv4Stack=true
   -Dawt.useSystemAAFontSettings=lcd
   -Dsun.java2d.renderer=sun.java2d.marlin.MarlinRenderingEngine
@@ -11,7 +15,8 @@
 
 - Go to 'Settings > PHP > Composer', disable 'Check for available package updates', disable 'Show composer.hson top panel with quick actions'
 
-- Go to 'Settings > Directories' and in 'Exclude files' input fields add next pattern `.ddev;.platform;.tmp_staging;_www;*.sql,*.map`. **NOTE** that sadly this needs to be done per project :(
+- Go to 'Settings > Directories' and in 'Exclude files' input fields add next pattern `.ddev;.platform;.tmp_staging;_www;*.sql;*.map;node_modules;files`. **NOTE** that sadly this needs to be done per project :(  
+  As alternative, because you probably have all this in .gitignore, go to 'Settings > Version Control > Git', enable 'Automatically exclude ignored directories from indexing'
 
 Restart PhpStorm.
 
