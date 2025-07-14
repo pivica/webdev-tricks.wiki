@@ -12,4 +12,6 @@ Qurated web development tips and snippets, gathered over time but often forgotte
 
 [[Ubuntu]]
 
+[[UI]]
+
 [[UX]]
