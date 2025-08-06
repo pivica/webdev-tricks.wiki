@@ -10,6 +10,8 @@ Qurated web development tips and snippets, gathered over time but often forgotte
 
 [[PhpStorm]]
 
+[[platform.sh]]
+
 [[Ubuntu]]
 
 [[UI]]
